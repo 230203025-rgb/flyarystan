@@ -1,0 +1,30 @@
+column,meaning,type,unit,allowed_range,missing_value_code
+flight_id,"Row number after cleaning, sorted by date and time",integer,-,1 to 27162,never missing
+flight_date,Day of the scheduled departure,date,YYYY-MM-DD,"2025-06-01 to 2025-08-31, 2026-06-01 to 2026-08-31",never missing
+year,Summer season,integer,year,"2025, 2026",never missing
+flight_no,Flight number,categorical,-,FS7001 to FS7999,never missing
+tail_id,Aircraft code (not the real registration),categorical,-,T01 to T28,never missing
+aircraft_type,Aircraft model,categorical,-,"A320ceo, A320neo",never missing
+seats,Seats on the aircraft,integer,seats,"180, 188",never missing
+origin,Departure airport,categorical,IATA code,20 airports,never missing
+destination,Arrival airport,categorical,IATA code,20 airports,never missing
+route_type,Both airports in Kazakhstan or not,categorical,-,"domestic, international",never missing
+distance_km,Great-circle distance of the route,integer,km,300 to 3000,never missing
+std_local,Scheduled departure,datetime,UTC+5,05:00 to 24:00,never missing
+sta_local,Scheduled arrival,datetime,UTC+5,until 00:30 next day,never missing
+atd_local,Actual departure,datetime,UTC+5,std_local - 5 min to + 10 h,"empty = cancelled, not recorded or typo"
+ata_local,Actual arrival,datetime,UTC+5,sta_local - 60 min to + 10 h,empty = cancelled or not recorded
+dep_hour,Hour of scheduled departure,integer,hour,0 to 23,never missing
+time_of_day,Part of the day of scheduled departure,categorical,-,"morning, day, evening, night",never missing
+leg_of_day,Which flight of the aircraft that day,integer,count,1 to 8,never missing
+planned_ground_min,Scheduled time on the ground before this flight,integer,minutes,30 to 60,empty = first flight of the day
+inbound_arr_delay_min,Arrival delay of the same aircraft's previous flight,integer,minutes,-60 to 600,"empty = first flight, previous flight cancelled or not recorded"
+dep_delay_min,Actual minus scheduled departure,integer,minutes,-5 to 600,"empty = cancelled, not recorded or typo"
+arr_delay_min,Actual minus scheduled arrival,integer,minutes,-60 to 600,empty = cancelled or not recorded
+delay_code,"Main reason of a delay over 15 min: RA late aircraft, GRD ground handling, ATC air traffic control, TEC technical, APT airport, PAX passengers, WX weather",categorical,-,"RA, GRD, ATC, TEC, APT, PAX, WX",empty = no delay over 15 min
+cancelled,Flight cancelled,binary,0/1,"0, 1",never missing
+late_dep_15,TARGET. Left more than 15 min late,binary,0/1,"0, 1","empty = cancelled, not recorded or typo"
+wx_temp_c,"Air temperature at origin, hour of departure (real)",float,°C,-10 to 50,never missing
+wx_precip_mm,Rain at origin in that hour (real),float,mm,0 to 50,never missing
+wx_gust_kmh,Wind gusts at origin in that hour (real),float,km/h,0 to 150,never missing
+wx_rain,1 mm of rain or more in that hour (real),binary,0/1,"0, 1",never missing

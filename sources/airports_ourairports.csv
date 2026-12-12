@@ -1,0 +1,21 @@
+ident,iata_code,name,municipality,iso_country,latitude_deg,longitude_deg,elevation_ft,type
+LTAI,AYT,Antalya International Airport,Antalya,TR,36.898701,30.800501,177.0,large_airport
+LTFJ,SAW,Istanbul Sabiha Gökçen International Airport,"Pendik, Istanbul",TR,40.898602,29.3092,312.0,large_airport
+UAAA,ALA,Almaty International Airport,Almaty,KZ,43.354267,77.042828,2234.0,large_airport
+UACC,NQZ,Nursultan Nazarbayev International Airport,Astana,KZ,51.027035,71.467094,1165.0,large_airport
+UACK,KOV,Kokshetau International Airport,Kokshetau,KZ,53.329102,69.594597,900.0,large_airport
+UAII,CIT,Shymkent International Airport,Shymkent,KZ,42.365021,69.47564,1385.0,large_airport
+UAIT,HSA,Hazrat Sultan International Airport,Turkıstan,KZ,43.311087,68.550352,951.0,large_airport
+UAKK,KGF,Sary-Arka Airport,Karaganda,KZ,49.670799,73.334396,1765.0,large_airport
+UAOO,KZO,Korkyt Ata International Airport,Kyzylorda,KZ,44.706902,65.592499,433.0,large_airport
+UARR,URA,Manshuk Mametova International Airport,Uralsk,KZ,51.151976,51.543652,125.0,large_airport
+UASK,UKK,Oskemen International Airport,Ust-Kamenogorsk (Oskemen),KZ,50.035033,82.496057,939.0,large_airport
+UASP,PWQ,Pavlodar International Airport,Pavlodar,KZ,52.194982,77.073088,410.0,large_airport
+UATE,SCO,Aktau International Airport,Aktau,KZ,43.860093,51.09086,73.0,large_airport
+UATG,GUW,Atyrau International Airport,Atyrau,KZ,47.121318,51.820343,-72.0,large_airport
+UATT,AKX,Aktobe International Airport,Aktobe,KZ,50.248116,57.204144,738.0,large_airport
+UAUU,KSN,Kostanay International Airport,Kostanay,KZ,53.206902,63.550301,595.0,large_airport
+UGKO,KUT,David the Builder Kutaisi International Airport,Kopitnari,GE,42.177448,42.485353,223.0,large_airport
+UGTB,TBS,Tbilisi International Airport,Tbilisi,GE,41.669201,44.9547,1624.0,large_airport
+UTFN,NMA,Namangan International Airport,Namangan,UZ,40.984622,71.5578,1555.0,large_airport
+ZWWW,URC,Ürümqi Tianshan International Airport,Ürümqi,CN,43.913584,87.479372,2125.0,large_airport
